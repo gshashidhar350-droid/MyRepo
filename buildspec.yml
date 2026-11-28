@@ -10,7 +10,7 @@ phases:
       - docker build -t $ECR_REPOSITORY_URI:latest .
   post_build:
     commands:
-      - printf '[{"name":"%s","imageUri":"%s"}]' "main" $ECR_REPOSITORY_URI:latest > imagedefinitions.json
+      - printf '[{"name":"%s","imageUri":"%s"}]' "app" $ECR_REPOSITORY_URI:latest > imagedefinitions.json
       - docker push $ECR_REPOSITORY_URI:latest
 artifacts:
   files:
