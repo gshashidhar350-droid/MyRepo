@@ -1,0 +1,3 @@
+interface Response{
+    res:string;
+}
